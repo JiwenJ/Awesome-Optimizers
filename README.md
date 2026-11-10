@@ -18,6 +18,7 @@ A curated list of papers that propose new optimizers or improve existing ones, n
 | [2026](#2026)&nbsp;(669) | [Nov](#november-2026) · [Oct](#october-2026) · [Sep](#september-2026) · [Aug](#august-2026) · [Jul](#july-2026) · [Jun](#june-2026) · [May](#may-2026) · [Apr](#april-2026) · [Mar](#march-2026) · [Feb](#february-2026) · [Jan](#january-2026) |
 | [2022–2025](lists/2022-2025.md)&nbsp;(67) | [2025](lists/2022-2025.md#2025) · [2024](lists/2022-2025.md#2024) · [2023](lists/2022-2025.md#2023) · [2022](lists/2022-2025.md#2022) |
 | Muon | [Weakly related papers](lists/muon-weakly-related.md) (129) · [Blogs, implementations and resources](lists/muon-resources.md) (277) |
+| Learning-rate schedules | [Horizon-Free Learning Rate Schedules](lists/horizon-free-learning-rate-schedules.md) |
 
 ## Optimizer Papers
 
